@@ -1,0 +1,7 @@
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code directory (optional, but commonly ignored)
+.vscode/

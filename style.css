@@ -1,0 +1,947 @@
+::-webkit-scrollbar {
+    width: 7px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--red-deep);
+}
+
+/* Reset settings */
+
+:root {
+    --red: #F91914;
+    --red-b: #B21222;
+    --red-deep: #4C0016;
+    --orange: #EF6F2E;
+    --mustard: #FFC614;
+    --gold: #F4A804;
+    --mustard-d: #ED900A;
+    --beige: #f5e3cd;
+    --green: #77C41E;
+    --black: #1B1B1B;
+    --white: #FFFFFF;
+    --blue: #2549f9;
+    --darkblue: #0d0071;
+    --grey: #a2a2a2;
+    --modak: 'Modak', cursive;
+    --mouse: 'Mouse Memoirs', sans-serif;
+    --body: 'Inter', sans-serif;
+    --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+    --ease: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+}
+
+body {
+    font-family: var(--body);
+    background: var(--beige);
+    color: var(--black);
+    overflow-x: clip;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    border: none;
+    background: none;
+    cursor: none;
+    font-family: inherit;
+}
+
+::selection {
+    background: var(--red);
+    color: var(--white);
+}
+
+::-webkit-scrollbar {
+    width: 7px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--white);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--grey);
+    border-radius: 4px;
+}
+
+
+/*header*/
+
+/* ==========================================================================
+   BUTTONS & CTAs
+   ========================================================================== */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 28px;
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 0.875rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.btn-white {
+    background-color: var(--color-white);
+    color: var(--color-black);
+    border: 1px solid var(--color-white);
+}
+
+.btn-white:hover {
+    background-color: var(--color-porsche-red);
+    border-color: var(--color-porsche-red);
+    color: var(--color-white);
+}
+
+.btn-outline-white {
+    background-color: transparent;
+    color: var(--color-white);
+    border: 1.5px solid var(--color-white);
+}
+
+.btn-outline-white:hover {
+    background-color: var(--color-white);
+    color: var(--color-black);
+}
+
+
+/* ==========================================================================
+   HEADER & FLYOUT MENU
+   ========================================================================== */
+.header {
+    display: flex;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: var(--header-height);
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.4) 60%, rgba(0, 0, 0, 0) 100%);
+    z-index: 900;
+    transition: var(--transition-fast);
+    padding: 1rem;
+}
+
+.header-parts {
+    color: #ffffff;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+}
+
+.header-inner {
+    max-width: var(--site-max-width);
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-left,
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 10%;
+}
+
+.header-right {
+    justify-content: flex-end;
+}
+
+.header-center {
+
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: 0.2rem;
+    color: #ffffff;
+    left: 8rem;
+    width: 19%;
+}
+
+/* Hamburger button */
+.menu-btn-container {
+    left: 0px;
+    display: flex;
+    align-items: center;
+    padding: 1px;
+    cursor: pointer;
+    z-index: 1005;
+    color: var(--color-white);
+    transition: var(--transition-fast);
+}
+
+.menu-btn-container:hover {
+    opacity: 0.8;
+}
+
+.menu-btn-text {
+
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+}
+
+.scroll-indicator {
+    position: absolute;
+    bottom: 30px;
+    opacity: 0.7;
+}
+
+
+/*  FOOTER SECTION*/
+/* --- Reset & Global Styles --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #111;
+    /* Dark placeholder for rest of the page */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* --- Footer Container --- */
+.site-footer {
+    background-color: #000000;
+    color: #949697;
+    /* Subdued gray text color used by Porsche */
+    padding: 40px 80px 60px 80px;
+    font-size: 14px;
+}
+
+/* --- Scroll Up Section --- */
+.scroll-up-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 60px;
+}
+
+.scroll-up-btn {
+    background: none;
+    border: none;
+    color: #ffffff;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    transition: color 0.2s ease;
+}
+
+.scroll-up-btn i {
+    font-size: 16px;
+}
+
+.scroll-up-btn:hover {
+    color: #97e81e;
+}
+
+/* --- Main Links Layout --- */
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    /* Matches the wide-left composition */
+    gap: 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.footer-col h3 {
+    color: #626669;
+    /* Lighter ash tone for labels */
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: none;
+    margin-bottom: 20px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 16px;
+}
+
+/* Mix of spacing for Left column */
+.col-left .contact-section {
+    margin-top: 45px;
+}
+
+
+
+.globe-icon {
+    font-size: 18px;
+    color: #ffffff;
+}
+
+.region-text {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.change-link {
+    color: #ffffff;
+    text-decoration: underline;
+    margin-left: 10px;
+    transition: opacity 0.2s;
+}
+
+.change-link:hover {
+    opacity: 0.8;
+}
+
+/* --- Global Link Overrides --- */
+.footer-link {
+    text-decoration: none;
+    color: #ffffff;
+    transition: opacity 0.2s;
+}
+
+.footer-link:hover {
+    opacity: 0.7;
+}
+
+.bold-link {
+    font-weight: 600;
+}
+
+/* --- Footer Divider Line --- */
+.footer-divider {
+    border: none;
+    border-top: 1px solid #222;
+    margin: 60px auto 40px auto;
+    max-width: 1400px;
+}
+
+/* --- Footer Bottom Row --- */
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Social media layout */
+.social-icons {
+    display: flex;
+    gap: 30px;
+}
+
+.social-icons a {
+    color: #ffffff;
+    font-size: 18px;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.social-icons a:hover {
+    opacity: 0.7;
+    transform: translateY(-2px);
+}
+
+/* App Badges Layout */
+.app-badges {
+    display: flex;
+    gap: 15px;
+}
+
+.badge-link img {
+    height: 32px;
+    /* Uniform height constraint for official store SVGs */
+    width: auto;
+    filter: brightness(0.9);
+    transition: filter 0.2s;
+}
+
+.badge-link img:hover {
+    filter: brightness(1);
+}
+
+
+
+
+
+.hero {
+    background-color: #161918;
+    width: 100%;
+    height: 100%;
+
+
+    .menu {
+        color: #ffffff;
+    }
+
+    .right {
+        display: flex;
+    }
+
+
+    .logo-container {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        /* Space between the logo and text */
+        font-size: 20px;
+    }
+
+    /* If using Font Awesome or SVG, you can style the color and size easily */
+    .logo-container i,
+    .logo-container svg {
+        color: #ffffff;
+        font-size: 24px;
+        /* Adjust size as needed */
+    }
+
+    .vdo {
+        width: 100%;
+        height: 85%;
+        z-index: 1;
+    }
+
+    .gtr {
+        position: absolute;
+        left: 5rem;
+        display: flex;
+        flex-direction: column;
+        font-size: 6rem;
+        top: 8rem;
+        font-family: "Porsche Next", "Arial Narrow", Arial, "Heiti SC", SimHei, sans-serif;
+        color: #ffffff;
+
+    }
+
+    .discover {
+        width: 40%;
+        justify-content: center;
+        font-size: 1.3rem;
+        font-family: "Porsche Next", "Arial Narrow", Arial, "Heiti SC", SimHei, sans-serif;
+        gap: 2rem;
+        background: rgba(0, 0, 0, 0.4);
+
+        border-radius: 20%;
+        color: #ffffff;
+    }
+}
+
+.cayenne {
+    position: relative;
+    width: 25%;
+
+}
+
+.macan {
+    width: 25%;
+
+}
+
+.panamera {
+    width: 25%;
+
+}
+
+.para {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    color: #666262;
+    text-align: center;
+    align-content: center;
+    font-size: 12px;
+    top: 10%;
+
+
+}
+
+.hola {
+    background-color: #ffffff;
+}
+
+.label {
+    left: 8%;
+    bottom: 50%;
+    position: relative;
+    background-color: #ffffff;
+    font-size: 72.512px;
+    color: var(--black);
+    font-family: "Porsche Next", "Arial Narrow", Arial, "Heiti SC", SimHei, sans-serif;
+
+}
+
+
+.hero-two {
+    position: relative;
+    width: 100%;
+    height: 550px;
+    background-color: #ffffff;
+}
+
+
+
+/* Container Setup */
+.card-container {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 300px));
+    gap: 24px;
+    padding: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #ffffff;
+    /* Matches the dark context */
+}
+
+/* Individual Card Styling */
+.card {
+    position: relative;
+    border-radius: 28px;
+    /* Smooth rounded corners matching the reference image */
+    overflow: hidden;
+    aspect-ratio: 2 / 1;
+    /* Keeps the standard image aspect ratio */
+    cursor: pointer;
+}
+
+/* Image behavior */
+.card-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* Subtle hover zoom effect */
+.card:hover .card-image {
+    transform: scale(1.03);
+}
+
+/* Text Overlay & Dark Gradient Base */
+.card-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    padding: 32px 24px;
+    /* Dark smooth gradient at the bottom for text legibility */
+    background: linear-gradient(to top,
+            rgba(0, 0, 0, 0.85) 0%,
+            rgba(0, 0, 0, 0.3) 40%,
+            rgba(0, 0, 0, 0) 100%);
+}
+
+/* Typography */
+.card-title {
+    color: #ffffff;
+    font-size: 1.6rem;
+    font-weight: 500;
+    line-height: 1.3;
+    margin: 0;
+    max-width: 70%;
+    letter-spacing: -0.02em;
+}
+
+/* Circular Arrow Button */
+.card-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.97);
+    backdrop-filter: blur(8px);
+    /* Gives it that glassy look */
+    -webkit-backdrop-filter: blur(8px);
+    color: #110e0e;
+    text-decoration: none;
+    transition: 0.3s ease;
+    transform: 0.3s ease;
+    flex-shrink: 0;
+}
+
+.card-btn svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* Interactive elements on hover */
+.card:hover .card-btn {
+    background-color: rgba(255, 255, 255, 0.3);
+    transform: scale(1.05);
+}
+
+
+/* --- Hero Three Container --- */
+.hero-three {
+    background-color: #000000;
+    padding: 60px 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    max-width: 1600px;
+    margin: 0 auto;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* --- Card Structure --- */
+.card-vdo {
+    display: flex;
+    flex-direction: column;
+    background-color: #000000;
+    cursor: pointer;
+}
+
+/* Media wrapper for the aspect ratio and absolute elements */
+.card-vdo .card-media-wrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 13;
+    /* Perfectly maintains the cinematic wide layout */
+    border-radius: 24px;
+    overflow: hidden;
+}
+
+/* Image/Video standard fill */
+.card-vdo .card-media {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* Smooth zoom on hover */
+.card-vdo:hover .card-media {
+    transform: scale(1.03);
+}
+
+/* Cinematic Dark Gradient Mask Overlay */
+.card-vdo .card-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom,
+            rgba(0, 0, 0, 0.4) 0%,
+            rgba(0, 0, 0, 0) 40%,
+            rgba(0, 0, 0, 0) 60%,
+            rgba(0, 0, 0, 0.5) 100%);
+    pointer-events: none;
+}
+
+/* --- Badges inside the media element --- */
+.card-vdo .card-badge {
+    position: absolute;
+    z-index: 2;
+    color: #ffffff;
+}
+
+/* Top center badges (The Model Numbers) */
+.card-vdo .top-badge {
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+}
+
+/* Custom weights to emulate the distinctive wide Porsche fonts */
+.model-number-911 {
+    font-size: 48px;
+    font-weight: 900;
+    letter-spacing: -2px;
+    font-stretch: expanded;
+}
+
+.model-number-718 {
+    font-size: 44px;
+    font-weight: 800;
+    font-style: italic;
+    letter-spacing: 2px;
+}
+
+/* Bottom corner tags (Gasoline, Availability notice) */
+.card-vdo .bottom-badge {
+    bottom: 20px;
+    left: 24px;
+    background-color: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* --- Bottom Info Row --- */
+.card-vdo .card-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 4px 10px 4px;
+    color: #ffffff;
+}
+
+.card-vdo .card-description {
+    font-size: 15px;
+    font-weight: 400;
+    color: #e1e1e1;
+    line-height: 1.4;
+    padding-right: 20px;
+}
+
+/* Arrow Button styling */
+.card-vdo .card-arrow-btn {
+    width: 70px;
+    height: 40px;
+    border-radius: 10%;
+    background-color: #222222;
+    border: none;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+/* Hover dynamic state for arrow */
+.card-vdo:hover .card-arrow-btn {
+    background-color: #333333;
+    transform: scale(1.05);
+}
+
+
+
+/*hero four*/
+.hero-four {
+    background-color: #ffffff;
+    position: relative;
+    width: 100%;
+    height: 400px;
+}
+
+.ggg {
+    font-family: "Porsche Next", "Arial Narrow", Arial, "Heiti SC", SimHei, sans-serif;
+    width: 100%;
+    text-align: center;
+    padding: 4rem;
+    gap: 2rem;
+    background-color: #ffffff;
+    font-size: 3rem;
+}
+
+.invisible {
+    color: #000000;
+    font-size: 10px;
+}
+
+.porscheag {
+    font-size: 18px;
+}
+
+.privacypolicy {
+    font-size: 18px;
+}
+
+
+
+/* 1. Define the color change animation */
+@keyframes dynamicBgChange {
+
+    0%,
+    5% {
+        background-color: #ffffff;
+        /* Initial color (0% to just under 20% scroll) */
+    }
+
+    20%,
+    95% {
+        background-color: #000000;
+        /* New color (20% scroll to the end of the section) */
+    }
+
+    95%,
+    100% {
+        background-color: #ffffff;
+
+    }
+
+}
+
+/* 2. Apply it to your section */
+.hero-three {
+
+    background-color: #1a1a1a;
+
+    transition: background-color 0.4s ease;
+
+    animation-name: dynamicBgChange;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+
+    animation-timeline: view();
+
+    animation-range: entry 0% exit 100%;
+
+    min-height: 100vh;
+    position: relative;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    /*1.global*/
+    body,
+    html {
+        font-size: 14px;
+    }
+
+    /* 2. Header Adjustment */
+    .header-left,
+    .header-right {
+        width: auto;
+        gap: 12px;
+    }
+
+    .header-center {
+        width: 35%;
+    }
+
+    /* 3. Hero Section  */
+    .hero .gtr {
+        left: 2rem;
+        top: 6rem;
+        font-size: 3rem;
+        /*edge overflow */
+    }
+
+    .hero .discover {
+        width: 65%;
+        font-size: 1rem;
+        padding: 8px 16px;
+    }
+
+    /* 4. Section Grid  */
+    .card-container {
+        grid-template-columns: 1fr;
+        padding: 16px;
+        gap: 16px;
+    }
+
+    .hero-two {
+        height: auto;
+        /* expansion auto */
+    }
+
+    .hero-three {
+        grid-template-columns: 1fr;
+        /*  view into single cards */
+        padding: 40px 16px;
+        gap: 32px;
+    }
+
+    /* 5. Component Card Adjustment inside Hero Sections */
+    .card-vdo .card-media-wrapper {
+        aspect-ratio: 4 / 3;
+        /* Optimized wider mobile layout context window */
+    }
+
+    .model-number-911 {
+        font-size: 36px;
+    }
+
+    .model-number-718 {
+        font-size: 32px;
+    }
+
+    .card-vdo .card-info {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .card-vdo .card-description {
+        padding-right: 0;
+    }
+
+    /* 6. Text Labels and Typographic Adjustments */
+    .label {
+        font-size: 32px;
+        left: 0;
+        text-align: center;
+        padding: 20px 0;
+    }
+
+    .ggg {
+        font-size: 2rem;
+        padding: 2rem 1rem;
+    }
+
+    /* 7. Footer Optimization */
+    .site-footer {
+        padding: 40px 20px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        /* Converts the 3-column footer  into 1  */
+        gap: 30px;
+    }
+
+    .col-left .contact-section {
+        margin-top: 25px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .social-icons {
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .app-badges {
+        justify-content: center;
+    }
+}
